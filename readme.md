@@ -13,7 +13,9 @@ The Akamai BMP Generator is a fully reversed implementation of Akamai's BMP (Bot
 - ✅ fast
 - ✅ Made in goLang
 - ✅ Support for multiple Akamai BMP versions:
+    - **4.4.0** (BAP-style header)
     - **4.2.1** (BAP-style header)
+    - **4.1.3**
     - **3.3.4**
     - **3.3.1**
     - **3.3.0**

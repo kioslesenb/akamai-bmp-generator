@@ -5,7 +5,7 @@ st.title("Akamai BMP Generator")
 
 host = st.sidebar.text_input("Server URL", "http://localhost:1337")
 version = st.sidebar.selectbox("BMP Version", [
-    "4.0.2","3.3.9","3.3.4","3.3.1","3.3.0",
+    "4.4.0","4.2.1","4.1.3","3.3.4","3.3.1","3.3.0",
     "3.2.3","3.1.0","2.2.3","2.2.2","2.1.2"])
 app  = st.sidebar.text_input("Package", "com.kohls.mcommerce.opal")
 lang = st.sidebar.text_input("Locale", "en_US")

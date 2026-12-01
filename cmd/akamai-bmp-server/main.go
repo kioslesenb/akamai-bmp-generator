@@ -20,9 +20,9 @@ import (
 	bmp330 "xvertile/akamai-bmp/bm/3.3.0"
 	bmp331 "xvertile/akamai-bmp/bm/3.3.1"
 	bmp334 "xvertile/akamai-bmp/bm/3.3.4"
-	bmp339 "xvertile/akamai-bmp/bm/3.3.9"
-	bmp402 "xvertile/akamai-bmp/bm/4.0.2"
+	bmp413 "xvertile/akamai-bmp/bm/4.1.3"
 	bmp421 "xvertile/akamai-bmp/bm/4.2.1"
+	bmp440 "xvertile/akamai-bmp/bm/4.4.0"
 	dm "xvertile/akamai-bmp/dm"
 )
 
@@ -53,9 +53,9 @@ var (
 	deviceManager dm.DeviceManager
 
 	akamaiBmpVersions = map[string]interface{}{
+		"4.4.0": bmp440.NewStable,
 		"4.2.1": bmp421.NewStable,
-		"4.0.2": bmp402.NewStable,
-		"3.3.9": bmp339.NewStable,
+		"4.1.3": bmp413.NewStable,
 		"3.3.4": bmp334.NewStable,
 		"3.3.1": bmp331.NewStable,
 		"3.3.0": bmp330.NewStable,
